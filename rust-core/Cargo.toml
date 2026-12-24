@@ -1,0 +1,22 @@
+[package]
+name = "netcat-core"
+version = "1.0.0"
+edition = "2021"
+description = "NET-CAT 检测内核：STUN/NAT/IPv6"
+
+[lib]
+name = "netcat_core"
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[dependencies]
+# 仅提供 JNI 函数表的 Rust 结构体绑定，无运行时逻辑。
+# 用它替代手写函数表偏移，避免索引错误导致真机崩溃。
+jni-sys = "0.4"
+
+[features]
+default = []
+
+[profile.release]
+opt-level = 2
+lto = true
+strip = true

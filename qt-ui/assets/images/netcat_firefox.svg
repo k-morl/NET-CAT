@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="globe" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#8CE0FF"/>
+      <stop offset="48%" stop-color="#29A3F5"/>
+      <stop offset="100%" stop-color="#0B4FB8"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="15%" y1="90%" x2="85%" y2="10%">
+      <stop offset="0%" stop-color="#E51C00"/>
+      <stop offset="32%" stop-color="#FF5500"/>
+      <stop offset="62%" stop-color="#FF8C00"/>
+      <stop offset="100%" stop-color="#FFC72C"/>
+    </linearGradient>
+    <linearGradient id="flame2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D41400"/>
+      <stop offset="45%" stop-color="#FF6A00"/>
+      <stop offset="100%" stop-color="#FFB300"/>
+    </linearGradient>
+    <linearGradient id="catface" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFC72C"/>
+      <stop offset="50%" stop-color="#FF8A00"/>
+      <stop offset="100%" stop-color="#F24E00"/>
+    </linearGradient>
+    <clipPath id="globeClip">
+      <circle cx="512" cy="528" r="292"/>
+    </clipPath>
+  </defs>
+
+  <!-- 蓝色地球 -->
+  <circle cx="512" cy="528" r="292" fill="url(#globe)"/>
+  <!-- 经纬网格 -->
+  <g clip-path="url(#globeClip)" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="6">
+    <ellipse cx="512" cy="528" rx="292" ry="96"/>
+    <ellipse cx="512" cy="528" rx="292" ry="196"/>
+    <ellipse cx="512" cy="528" rx="96" ry="292"/>
+    <ellipse cx="512" cy="528" rx="196" ry="292"/>
+    <line x1="220" y1="528" x2="804" y2="528"/>
+    <line x1="512" y1="236" x2="512" y2="820"/>
+  </g>
+  <!-- 地球高光 -->
+  <ellipse cx="420" cy="410" rx="120" ry="70" fill="#FFFFFF" opacity="0.18" transform="rotate(-28 420 410)"/>
+
+  <!-- 橙红火焰环绕主体（包裹地球，左下卷尾 + 右上猫头基座） -->
+  <path fill="url(#flame)" d="
+    M 800 400
+    C 880 470 872 600 792 700
+    C 690 842 500 900 340 858
+    C 250 834 182 780 150 706
+    C 132 662 130 612 148 576
+    C 168 620 214 656 268 668
+    C 236 620 228 552 252 492
+    C 274 436 326 396 382 388
+    C 344 424 330 478 344 528
+    C 362 594 428 634 500 626
+    C 574 618 622 558 610 484
+    C 600 424 552 380 492 372
+    C 560 336 648 336 718 372
+    C 772 386 786 392 800 400 Z"/>
+
+  <!-- 左下卷曲火焰猫尾 -->
+  <path fill="url(#flame2)" d="
+    M 300 856
+    C 190 820 118 726 122 614
+    C 126 512 188 430 268 396
+    C 222 452 206 522 224 588
+    C 240 648 288 690 348 700
+    C 300 724 274 766 276 812
+    C 278 834 288 848 300 856 Z"/>
+
+  <!-- 右上猫头 -->
+  <g>
+    <!-- 猫耳 + 头轮廓 -->
+    <path fill="url(#catface)" d="
+      M 636 340
+      L 622 196
+      C 620 178 640 168 654 180
+      L 724 248
+      L 806 176
+      C 820 164 840 176 836 196
+      L 820 344
+      C 858 388 874 448 860 506
+      C 844 572 786 616 720 622
+      C 652 628 590 588 572 520
+      C 556 458 580 386 636 340 Z"/>
+    <!-- 猫脸白色留白区 -->
+    <path fill="#FFF4E0" d="
+      M 700 430
+      C 740 410 796 424 816 468
+      C 834 510 818 562 774 580
+      C 730 598 678 576 666 532
+      C 656 494 668 448 700 430 Z"/>
+    <!-- 眼睛 -->
+    <ellipse cx="722" cy="492" rx="13" ry="20" fill="#2B2B2B" transform="rotate(-12 722 492)"/>
+    <ellipse cx="782" cy="488" rx="13" ry="20" fill="#2B2B2B" transform="rotate(10 782 488)"/>
+    <circle cx="727" cy="485" r="4" fill="#FFFFFF"/>
+    <circle cx="787" cy="481" r="4" fill="#FFFFFF"/>
+    <!-- 鼻子 -->
+    <path fill="#E6532A" d="M 746 532 L 764 532 L 755 544 Z"/>
+    <!-- 胡须 -->
+    <g stroke="#8A4A1E" stroke-width="5" stroke-linecap="round" opacity="0.8">
+      <line x1="690" y1="528" x2="640" y2="520"/>
+      <line x1="690" y1="542" x2="644" y2="548"/>
+      <line x1="816" y1="528" x2="866" y2="520"/>
+      <line x1="816" y1="542" x2="862" y2="548"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file alias="ArticlePage.qml">E:/NETCAT/NET-CAT/qt-ui/qml/ArticlePage.qml</file>
+        <file alias="components/Card.qml">E:/NETCAT/NET-CAT/qt-ui/qml/components/Card.qml</file>
+        <file alias="components/PageHeader.qml">E:/NETCAT/NET-CAT/qt-ui/qml/components/PageHeader.qml</file>
+        <file alias="components/PrimaryButton.qml">E:/NETCAT/NET-CAT/qt-ui/qml/components/PrimaryButton.qml</file>
+        <file alias="components/StatTile.qml">E:/NETCAT/NET-CAT/qt-ui/qml/components/StatTile.qml</file>
+        <file alias="HistoryPage.qml">E:/NETCAT/NET-CAT/qt-ui/qml/HistoryPage.qml</file>
+        <file alias="HomePage.qml">E:/NETCAT/NET-CAT/qt-ui/qml/HomePage.qml</file>
+        <file alias="IPv6DetailPage.qml">E:/NETCAT/NET-CAT/qt-ui/qml/IPv6DetailPage.qml</file>
+        <file alias="IPv6InfoPage.qml">E:/NETCAT/NET-CAT/qt-ui/qml/IPv6InfoPage.qml</file>
+        <file alias="Main.qml">E:/NETCAT/NET-CAT/qt-ui/qml/Main.qml</file>
+        <file alias="qmldir">E:/NETCAT/NET-CAT/qt-ui/qml/qmldir</file>
+        <file alias="SettingsPage.qml">E:/NETCAT/NET-CAT/qt-ui/qml/SettingsPage.qml</file>
+        <file alias="Theme.qml">E:/NETCAT/NET-CAT/qt-ui/qml/Theme.qml</file>
+        <file alias="TutorialPage.qml">E:/NETCAT/NET-CAT/qt-ui/qml/TutorialPage.qml</file>
+    </qresource>
+    <qresource prefix="/assets/images">
+        <file alias="app_logo.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/app_logo.png</file>
+        <file alias="cat_angry_color_maofan.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_angry_color_maofan.png</file>
+        <file alias="cat_cool_color.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_cool_color.png</file>
+        <file alias="cat_crying_color_maofan.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_crying_color_maofan.png</file>
+        <file alias="cat_eating_color_maofan.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_eating_color_maofan.png</file>
+        <file alias="cat_happy_color.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_happy_color.png</file>
+        <file alias="cat_love_color.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_love_color.png</file>
+        <file alias="cat_playing_color_maofan.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_playing_color_maofan.png</file>
+        <file alias="cat_sleeping_color.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_sleeping_color.png</file>
+        <file alias="cat_surprised_color.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_surprised_color.png</file>
+        <file alias="cat_thinking_color.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_thinking_color.png</file>
+        <file alias="cat_wink_color.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/cat_wink_color.png</file>
+        <file alias="ic_launcher_final.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/ic_launcher_final.png</file>
+        <file alias="maodianfan_qr.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/maodianfan_qr.png</file>
+        <file alias="nat_diagram_fullcone.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/nat_diagram_fullcone.png</file>
+        <file alias="nat_diagram_portrestrictedcone.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/nat_diagram_portrestrictedcone.png</file>
+        <file alias="nat_diagram_restrictedcone.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/nat_diagram_restrictedcone.png</file>
+        <file alias="nat_diagram_symmetric.png">E:/NETCAT/NET-CAT/qt-ui/assets/images/nat_diagram_symmetric.png</file>
+    </qresource>
+    <qresource prefix="/assets/articles">
+        <file alias="console-nat-optimization-guide.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/console-nat-optimization-guide.md</file>
+        <file alias="home-network-optimization.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/home-network-optimization.md</file>
+        <file alias="nat-game-latency-guide.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/nat-game-latency-guide.md</file>
+        <file alias="nat-type-impact.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/nat-type-impact.md</file>
+        <file alias="nat3-optimization-guide.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/nat3-optimization-guide.md</file>
+        <file alias="nat4-optimization-guide.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/nat4-optimization-guide.md</file>
+        <file alias="privacy-agreement.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/privacy-agreement.md</file>
+        <file alias="Set-the-ONT-to-bridge.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/Set-the-ONT-to-bridge.md</file>
+        <file alias="what-is-nat.md">E:/NETCAT/NET-CAT/qt-ui/assets/articles/what-is-nat.md</file>
+    </qresource>
+    <qresource prefix="/assets/fonts">
+        <file alias="msyh.ttc">C:/Windows/Fonts/msyh.ttc</file>
+    </qresource>
+</RCC>

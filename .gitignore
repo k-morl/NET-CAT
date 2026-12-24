@@ -1,0 +1,24 @@
+# Gradle / Android 构建产物
+.gradle/
+**/build/
+!engine/build/
+engine/build/classes/
+local.properties
+*.iml
+.idea/
+
+# 忽略无关依赖与生成的中间文件
+
+# 大文件与工具
+*.apk
+*.zip
+tools/
+rust-core/target/
+qt-android/build/
+*.idsig
+*.jks
+*.keystore
+
+# 系统
+.DS_Store
+Thumbs.db
